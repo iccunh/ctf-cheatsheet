@@ -24,14 +24,44 @@ const explorerConfig: Partial<ExplorerOptions> = {
   },
 }
 
+const breadcrumbs = Component.Breadcrumbs({
+  spacerSymbol: "/",
+  rootName: "Home",
+  resolveFrontmatterTitle: true,
+  showCurrentPage: true,
+})
+
+const sidebarLeft = [
+  Component.PageTitle(),
+  Component.MobileOnly(Component.Spacer()),
+  Component.Flex({
+    components: [
+      {
+        Component: Component.Search(),
+        grow: true,
+      },
+      { Component: Component.Darkmode() },
+      { Component: Component.ReaderMode() },
+    ],
+  }),
+  Component.Explorer(explorerConfig),
+]
+
+const tableOfContents = Component.DesktopOnly(
+  Component.ConditionalRender({
+    component: Component.TableOfContents(),
+    condition: (page) => page.fileData.slug !== "index",
+  }),
+)
+
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
   afterBody: [],
   footer: Component.Footer({
     links: {
-      "GitHub Repository": "https://github.com/iccunh/ctf-cheatsheet",
-      "Powered by Quartz": "https://quartz.jzhao.xyz/",
+      GitHub: "https://github.com/iccunh/ctf-cheatsheet",
+      Quartz: "https://quartz.jzhao.xyz/",
     },
   }),
 }
@@ -39,55 +69,17 @@ export const sharedPageComponents: SharedLayout = {
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
     Component.ConditionalRender({
-      component: Component.Breadcrumbs(),
+      component: breadcrumbs,
       condition: (page) => page.fileData.slug !== "index",
     }),
     Component.ArticleTitle(),
-    Component.ContentMeta(),
-    Component.TagList(),
   ],
-  left: [
-    Component.PageTitle(),
-    Component.MobileOnly(Component.Spacer()),
-    Component.Flex({
-      components: [
-        {
-          Component: Component.Search(),
-          grow: true,
-        },
-        { Component: Component.Darkmode() },
-        { Component: Component.ReaderMode() },
-      ],
-    }),
-    Component.Explorer(explorerConfig),
-  ],
-  right: [
-    Component.Graph(),
-    Component.DesktopOnly(Component.TableOfContents()),
-    Component.Backlinks(),
-  ],
+  left: sidebarLeft,
+  right: [tableOfContents],
 }
 
 export const defaultListPageLayout: PageLayout = {
-  beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
-  left: [
-    Component.PageTitle(),
-    Component.MobileOnly(Component.Spacer()),
-    Component.Flex({
-      components: [
-        {
-          Component: Component.Search(),
-          grow: true,
-        },
-        { Component: Component.Darkmode() },
-        { Component: Component.ReaderMode() },
-      ],
-    }),
-    Component.Explorer(explorerConfig),
-  ],
-  right: [
-    Component.Graph(),
-    Component.DesktopOnly(Component.TableOfContents()),
-    Component.Backlinks(),
-  ],
+  beforeBody: [breadcrumbs, Component.ArticleTitle()],
+  left: sidebarLeft,
+  right: [Component.DesktopOnly(Component.TableOfContents())],
 }
