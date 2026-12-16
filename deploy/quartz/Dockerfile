@@ -17,6 +17,7 @@ WORKDIR /repo
 COPY . /repo
 RUN cp /repo/deploy/quartz/quartz.config.ts /quartz/quartz.config.ts \
     && cp /repo/deploy/quartz/quartz.layout.ts /quartz/quartz.layout.ts \
+    && cp /repo/deploy/quartz/custom.scss /quartz/quartz/styles/custom.scss \
     && python3 /repo/deploy/quartz/prepare_content.py \
         --repo-root /repo \
         --output-dir /quartz/content \
