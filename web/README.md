@@ -38,6 +38,8 @@ Authors: myself, ziru
 | Java EL / Spring params / Tomcat internals | [Java / Spring](java-spring.md) |
 | React Server Components / Next.js App Router | [React / Next.js](react.md) |
 | CORS, postMessage, opener, SameSite | [Browser Security](browser-security.md) |
+| Cross-site request forgery, token/SameSite bypass | [CSRF](csrf.md) |
+| LDAP filter or XML XPath login/search | [LDAP / XPath](ldap-xpath.md) |
 | Debug mode, actuator, `.env`, default secrets | [Framework Misconfig](framework-misconfig.md) |
 | Gremlin / graph traversal eval | [Graph Query](graph-query.md) |
 | PHP wrappers, webshells, filter chains | [PHP](php.md) |
