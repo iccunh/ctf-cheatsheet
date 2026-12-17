@@ -24,6 +24,7 @@
   * [Java Spring](web/java-spring.md)
   * [React / Next.js](web/react.md)
   * [Browser Security](web/browser-security.md)
+  * [CSRF](web/csrf.md)
   * [NoSQL](web/nosql.md)
   * [Prototype Pollution](web/prototype-pollution.md)
   * [Request Parsing](web/request-parsing.md)
