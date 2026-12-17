@@ -17,6 +17,7 @@
   * [Auth](web/auth.md)
   * [API / Logic](web/api-logic.md)
   * [Recon / OSINT](web/recon.md)
+  * [Subdomain Takeover](web/subdomain-takeover.md)
   * [Deserialization](web/deserialization.md)
   * [Node.js](web/nodejs.md)
   * [GraphQL](web/graphql.md)
