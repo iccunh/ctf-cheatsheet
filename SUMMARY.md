@@ -3,6 +3,7 @@
 * [CTF Cheatsheet](README.md)
 * [Linux](linux/README.md)
   * [Useful Commands](linux/useful-commands.md)
+  * [Enumeration](linux/enumeration.md)
   * [Command Injection](linux/command-injection.md)
 * [Web](web/README.md)
   * [SQL Injection](web/sql-injection.md)
