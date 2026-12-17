@@ -6,6 +6,7 @@
   * [Enumeration](linux/enumeration.md)
   * [Command Injection](linux/command-injection.md)
   * [Privilege Escalation](linux/privesc.md)
+  * [SUID / SGID](linux/suid-sgid.md)
 * [Web](web/README.md)
   * [SQL Injection](web/sql-injection.md)
   * [XSS](web/xss.md)
