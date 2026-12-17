@@ -40,7 +40,7 @@ https://www.securitytrails.com/
 https://web.archive.org/
 ```
 
-Nested names matter. If `dev.example.com` exists, enumerate `*.dev.example.com` too, and test `Host` headers against every discovered IP.
+Nested names matter. If `dev.example.com` exists, enumerate `*.dev.example.com` too, and test `Host` headers against every discovered IP. Also resolve every discovered subdomain and inspect CNAME chains for dangling third-party targets; see [Subdomain Takeover](subdomain-takeover.md).
 
 ## GitHub And VCS OSINT
 

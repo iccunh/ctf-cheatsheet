@@ -21,6 +21,7 @@ Authors: myself, ziru
 | Login, JWT, signed cookie, role check | [Auth](auth.md) |
 | IDOR, mass assignment, reset flow, race | [API / Logic](api-logic.md) |
 | Subdomains, GitHub, Swagger, app ID, chatbot | [Recon / OSINT](recon.md) |
+| Dangling CNAME/subdomain pointing to a SaaS | [Subdomain Takeover](subdomain-takeover.md) |
 | Duplicate params, nested query, raw forward | [Request Parsing](request-parsing.md) |
 | Proxy path/header mismatch | [Proxy](proxy.md) |
 | WAF block, signature bypass, origin/proxy parser mismatch | [WAF / Filter Bypass](waf.md) |
