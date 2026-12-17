@@ -5,6 +5,7 @@
   * [Useful Commands](linux/useful-commands.md)
   * [Enumeration](linux/enumeration.md)
   * [Command Injection](linux/command-injection.md)
+  * [Privilege Escalation](linux/privesc.md)
 * [Web](web/README.md)
   * [SQL Injection](web/sql-injection.md)
   * [XSS](web/xss.md)
