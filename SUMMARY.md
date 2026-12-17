@@ -7,6 +7,7 @@
   * [Command Injection](linux/command-injection.md)
   * [Privilege Escalation](linux/privesc.md)
   * [SUID / SGID](linux/suid-sgid.md)
+  * [Cron](linux/cron.md)
 * [Web](web/README.md)
   * [SQL Injection](web/sql-injection.md)
   * [XSS](web/xss.md)
